@@ -1,16 +1,61 @@
-# React + Vite
+🌿 SEO Tag Viewer — Modern SEO Audit Tool (React + Node.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, aesthetic, and ultra-simple SEO inspection tool.
+Paste any URL → instantly get its SEO tags, performance insights, and improvement suggestions.
 
-Currently, two official plugins are available:
+Built with a sage–cream modern UI, smooth animations, and a fast backend analyzer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
 
-## React Compiler
+🔍 Meta Tag Viewer (title, description, keywords, open graph, robots, favicon…)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⚡ Fast Page Scanner using Node + Cheerio
 
-## Expanding the ESLint configuration
+🧩 SEO Health Score
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🚨 Issue Detection (missing tags, low-length titles, weak descriptions, etc.)
+
+📌 Improvement Suggestions
+
+📱 Fully Responsive UI
+
+🎨 Soft Aesthetic Theme (sage, cream, charcoal)
+
+🎞️ Smooth Animations (Framer Motion)
+
+🛠️ Tech Stack
+Frontend
+
+. React (Vite)
+
+. Bootstrap
+
+. Axios
+
+. Framer Motion
+
+. React Icons
+
+. Backend
+
+. Node.js
+
+. Express
+
+. Cheerio
+
+. Axios
+
+. CORS
+
+🚀 How It Works
+
+1 : Enter any website URL
+
+2 : Backend fetches and parses HTML
+
+3 : Extracts SEO tags + issues
+
+Sends structured report back
+
+UI displays clean SEO summary + score
